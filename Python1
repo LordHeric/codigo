@@ -1,0 +1,17 @@
+#Trabalhando com variaveis
+#operando numeros matematicamente
+#inserindo valores e definindo variaveis
+x=int(input("Insira um valor inteiro de 0 a 9:   "))
+print("O valor inteiro escolhido foi:  ",x)
+y=int(input("Insira um valor inteiro negativo  de -1 a -9:   "))
+print("O valor inteiro negativo escolhido foi: ",y)
+#Definindo variaveis das operacoes matematicas
+z=x+y
+w=x-y
+k=x*y
+q=x/y
+#Retornando os resultados requeridos para o usuario
+print("A soma de x e y e:", z)
+print("A subtracao entre x e y e:", w)
+print("O produto entre x e y e:",  k)
+print("A razao entre x e y e:", q)
